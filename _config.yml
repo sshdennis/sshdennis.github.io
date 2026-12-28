@@ -80,7 +80,9 @@ meta_generator: true
 date_format: YYYY-MM-DD
 time_format: HH:mm:ss
 ## updated_option supports 'mtime', 'date', 'empty'
-updated_option: 'mtime'
+## CI 每次都是全新 checkout，檔案 mtime 會等於建置時間，所以不用 'mtime'。
+## 文章有改過就在 front matter 寫 updated。
+updated_option: 'date'
 
 # Pagination
 ## Set per_page to 0 to disable pagination
