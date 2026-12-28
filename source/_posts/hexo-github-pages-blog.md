@@ -9,137 +9,137 @@ tags:
 
 # 什麼是 Hexo？
 
-[Hexo](https://hexo.io/zh-tw/) 是一款基於 Node.js 的靜態網站生成器，以簡單、快速且強大的設計聞名。它特別適合用於建立技術部落格或個人網站，透過支援 Markdown 語法，讓使用者可以輕鬆撰寫並發佈內容。此外，Hexo 提供了大量的佈景主題和外掛，讓網站能快速打造個性化的外觀與功能。
+[Hexo](https://hexo.io/zh-tw/) 是一款以 Node.js 開發的靜態網站產生器，特色是簡單、速度快。它很適合用來架技術部落格或個人網站：文章用 Markdown 寫，再由 Hexo 轉成網頁。另外 Hexo 有大量的佈景主題和外掛，可以很快調整出想要的外觀與功能。
 
-# 什麼是 Github？
+# 什麼是 GitHub？
 
-[GitHub](https://github.com/) 只要是工程師就一定不陌生，它是是目前全球最受歡迎的程式碼託管與版本控制平台，主要用於儲存和管理軟體開發專案。它結合了 Git 的版本控制功能與社群協作工具，讓開發者可以輕鬆管理程式碼、追蹤變更，並與其他開發者合作完成專案。
+[GitHub](https://github.com/) 只要是工程師就一定不陌生，它是目前全球最多人使用的程式碼託管平台，主要用來存放和管理軟體專案。它把 Git 的版本控制和協作工具整合在一起，讓開發者可以管理程式碼、追蹤變更，並和其他人一起完成專案。
 
-# 為什麼選擇 Github 搭配 Hexo 來建立個人網站？
+# 為什麼選擇 GitHub 搭配 Hexo 來建立個人網站？
 
-選擇 GitHub 搭配 Hexo 來建立個人網站是一個非常受歡迎的組合，因為它具備多項優勢，特別適合技術 Blog 或簡單的個人網站。以下是主要原因和優勢：
+GitHub 搭配 Hexo 是很常見的架站組合，特別適合技術 Blog 或簡單的個人網站。主要有以下幾個原因：
 
 1. 免費的網站託管服務
 
-    **GitHub Pages** 提供免費的網站託管，特別適合靜態網站（如 Hexo 生成的網站）。
-    * 成本低：不用支付伺服器費用，只需擁有一個 GitHub 帳號即可啟用。
-    * 簡單易用：只需將網站的靜態檔案部署到 GitHub Pages，系統會自動生成並上線網站。
+    **GitHub Pages** 提供免費的網站託管，很適合靜態網站（例如 Hexo 產生的網站）。
+    * 成本低：不用付伺服器費用，有 GitHub 帳號就能用。
+    * 簡單易用：把網站的靜態檔案推到 GitHub Pages，網站就會自動上線。
 
 2. Hexo 使用簡單
 
-    Hexo 是一款輕量級、速度快的靜態網站生成器
-    * 支援 Markdown：用戶可以用簡單的 Markdown 語法撰寫文章，大幅提高寫作效率。
-    * 生成速度快：即使是大量的文章，Hexo 也能快速生成靜態檔案。
-    * 可擴展性強：**提供多種佈景主題與外掛**，可以輕鬆定製網站功能和外觀。
+    Hexo 是一款輕量、速度快的靜態網站產生器。
+    * 支援 Markdown：用簡單的 Markdown 語法就能寫文章，寫起來比較省事。
+    * 產生速度快：文章很多的時候，也能很快產生靜態檔案。
+    * 擴充性好：**提供多種佈景主題與外掛**，可以依需求調整網站的功能和外觀。
 
-3. GitHub 與 Hexo 的完美結合
+3. GitHub 與 Hexo 搭配得很好
 
-    Git 的版本控制功能
-    * 在開發網站時，Git 的版本控制可以幫助管理每次變更。
-    * 如果不小心修改錯誤，Git 可以讓你快速恢復到之前的版本，降低風險。
+    Git 的版本控制
+    * 調整網站時，每次變更都有紀錄。
+    * 不小心改壞了，可以很快回到之前的版本。
 
     部署流程簡單
-    * Hexo 提供 hexo deploy 指令，搭配 Hexo 的 Git 部署外掛，網站的靜態檔案可以一鍵部署到 GitHub Pages，非常方便。
+    * Hexo 提供 `hexo deploy` 指令，搭配 Git 部署外掛，一行指令就能把網站的靜態檔案部署到 GitHub Pages。
 
 4. 穩定與安全
 
-    GitHub Pages 的穩定性和安全性是許多其他託管平台無法比擬的：
-    * 高可靠性：GitHub 使用全球分佈的伺服器，確保網站在全球各地的訪問速度與穩定性。
-    * 自動 SSL 憑證：所有 GitHub Pages 網站都自動配置了 HTTPS，確保網站的安全性。
+    GitHub Pages 的穩定性和安全性都有一定水準：
+    * 可靠：GitHub 的伺服器分佈在全球各地，各地連線的速度和穩定性都不錯。
+    * 自動 SSL 憑證：GitHub Pages 的網站都會自動設定好 HTTPS。
 
-5. 擁有專屬的域名與作品展示
-    * GitHub Pages 支援自定義域名，讓你擁有一個專屬的網站地址（如 yourname.com）。不過需要另外購買。
-    * 透過 Hexo，能輕鬆建立作品集、技術部落格或個人品牌網站，展示技能與成果，特別對求職和建立專業形象非常有幫助。
+5. 可以用自己的網域，也適合展示作品
+    * GitHub Pages 支援自訂網域，可以用自己的網址（例如 yourname.com），不過網域要另外購買。
+    * 用 Hexo 可以建立作品集、技術部落格或個人網站，用來展示技能與成果，對求職和建立專業形象都有幫助。
 
 <!-- more -->
 
 # 安裝前的準備工具
 
 在開始安裝 Hexo 之前，需要先準備以下工具：
-1.	[Git](https://git-scm.com/)：版本控制工具，用於管理專案代碼並進行部署。
-2.	[NVM（Node Version Manager）](https://github.com/nvm-sh/nvm)：一個 Node.js 的版本管理工具，方便切換不同版本的 Node.js。
-3.	Node.js：Hexo 是基於 Node.js 的，因此需要安裝這個環境。建議使用 **NVM** 安裝，確保可以輕鬆切換 Node.js 的版本。
-4.	[Visual Studio Code](https://code.visualstudio.com/)：一款熱門的編輯器，用於編輯和管理 Hexo 專案中的檔案。可安裝 Markdown 也可以使用其他的文字編輯工具取代
+1. [Git](https://git-scm.com/)：版本控制工具，用來管理專案的程式碼並進行部署。
+2. [NVM（Node Version Manager）](https://github.com/nvm-sh/nvm)：Node.js 的版本管理工具，方便切換不同版本的 Node.js。
+3. Node.js：Hexo 是用 Node.js 開發的，所以需要先安裝。建議用 **NVM** 安裝，之後要切換 Node.js 版本比較方便。
+4. [Visual Studio Code](https://code.visualstudio.com/)：常見的編輯器，用來編輯 Hexo 專案裡的檔案。可以另外安裝 Markdown 相關的擴充套件，也可以改用其他你習慣的文字編輯器。
 
 # 安裝 Hexo
 
-準備好上述工具後，開啟終端機，透過 npm 安裝 Hexo：
+準備好上述工具後，開啟終端機，用 npm 安裝 Hexo：
 ```bash
 $ npm install hexo-cli -g
 ```
 
-安裝完成後，你可以透過使用以下指令確認 Hexo 是否已正確安裝。
-```
+安裝完成後，可以用以下指令確認 Hexo 有沒有裝好：
+```bash
 $ hexo -v
 ```
 
 # 建立 GitHub 專案
 
-Hexo 預設支援將靜態網站部署到 GitHub Pages，因此你需要先建立一個 GitHub Repository：
+要把網站部署到 GitHub Pages，需要先建立一個 GitHub Repository：
 1. 登入 GitHub。
 2. 點擊右上角的「+」按鈕，選擇 New repository。
-3. 輸入專案名稱（例如：username.github.io），一定要是 `.github.io` 結尾
+3. 輸入專案名稱（例如：username.github.io），一定要是 `.github.io` 結尾。
 4. 選擇「Public」，並點擊 Create repository。
 
 # 建立 Hexo 專案
 
-在 GitHub Repository 建立好後，按照以下步驟建立並初始化 Hexo 專案：
+GitHub Repository 建好之後，照以下步驟建立並初始化 Hexo 專案：
 
 1. 使用 Git 將 repository clone 到本機：
-    ```
+    ```bash
     $ git clone git@github.com:sshdennis/sshdennis.github.io.git
     ```
-    * sshdennis 記得替換掉
+    * `sshdennis` 記得換成你自己的帳號。
 
 2. 初始化 Hexo 專案：
-    ```
+    ```bash
     $ hexo init sshdennis.github.io
     $ cd sshdennis.github.io
     ```
 
 3. 安裝所需的套件：
-    ```
+    ```bash
     $ npm install
     ```
 
 4. 啟動 Hexo server 並預覽網站：
-    ```
+    ```bash
     $ hexo server
     ```
-    * 在瀏覽器輸入 http://localhost:4000，即可看到你的 Hexo 網站
+    * 在瀏覽器輸入 http://localhost:4000，即可看到你的 Hexo 網站。
 
 5. 安裝 Hexo 部署外掛，方便將網站內容推送到 GitHub Pages：
-    ```
+    ```bash
     $ npm install hexo-deployer-git --save
     ```
 
 6. 清理 cache 並 deploy 網站到 GitHub Pages：
-    ```
+    ```bash
     $ hexo clean && hexo deploy
     ```
 
 # Hexo 資料夾與檔案
 
-Hexo 的專案資料夾包含多個重要目錄與檔案：
-* _config.yml
-  * 主配置檔案，用於設定網站資訊、路徑與外掛等。
-* source/
-  * 存放網站內容，如文章與頁面。
-* public/
-  * 網站的靜態檔案，部署時會生成此目錄內容。
+Hexo 專案裡有幾個重要的目錄與檔案：
+* `_config.yml`
+  * 主要設定檔，用來設定網站資訊、路徑與外掛等。
+* `source/`
+  * 存放網站內容，例如文章與頁面。
+* `public/`
+  * 產生出來的靜態網站檔案，部署的就是這個目錄的內容。
 
 
 # Hexo theme 佈景主題
 
-Hexo 提供了多種佈景主題，讓你的網站可以有不同的風格與功能。以下是兩個熱門的選擇：
+Hexo 有很多佈景主題可以選，風格與功能各有不同。以下是兩個熱門的選擇：
 
 * [Butterfly](https://github.com/jerryc127/hexo-theme-butterfly)
-  * 設計精美且功能強大，適合用於技術部落格。
-  * 提供詳細的安裝與配置文件，適合新手快速上手。
+  * 設計精美、功能多，適合技術部落格。
+  * 安裝與設定的文件很詳細，新手也容易上手。
 * [NexT](https://github.com/next-theme/hexo-theme-next)
-  * 簡約大方的設計，功能模組化，方便進行客製化調整。
+  * 設計簡約，功能模組化，方便客製化。
   * 支援多種社群分享按鈕與外掛。
 
 # 結語
 
-Hexo 是一款高效又靈活的靜態網站生成器，不論你是想建立一個技術部落格，還是個人作品集，Hexo 都能滿足需求。希望這篇教學能幫助你快速上手，打造屬於自己的網站！如果你還有其他問題或需求，歡迎在留言區分享你的想法！
+Hexo 是一款快速又有彈性的靜態網站產生器，不管是技術部落格還是個人作品集都適用。希望這篇教學能幫你順利架好自己的網站。有其他問題的話，歡迎在留言區提出！
