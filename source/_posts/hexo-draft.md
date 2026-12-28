@@ -1,7 +1,7 @@
 ---
 title: '[Hexo] 如何使用 Draft 機制高效管理文章'
 date: 2024-11-23 00:52:23
-updated: 2024-11-23 00:56:23
+updated: 2026-12-29 01:24:17
 alias: Hexo-如何使用-Draft-機制高效管理文章/index.html
 tags:
 - hexo
