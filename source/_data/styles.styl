@@ -1,0 +1,15 @@
+// Prism 的佈景主題會把程式碼區塊的字體設成跟內文一樣大，並換成自己的字型。
+// 這裡調回 NexT 原本程式碼區塊的字體大小、字型、行高與區塊間距。
+pre[class*='language-'] {
+  font-family: $code-font-family;
+  font-size: $table-font-size;
+  line-height: $line-height-code-block;
+  margin: 0 auto 20px;
+
+  code[class*='language-'] {
+    font-family: inherit;
+    font-size: 1em;
+    line-height: inherit;
+    text-shadow: none;
+  }
+}
