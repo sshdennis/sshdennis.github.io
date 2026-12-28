@@ -102,11 +102,9 @@ theme: next
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
+## 由 GitHub Actions 發布（.github/workflows/pages.yml），不使用 hexo deploy
 deploy:
-  type: 'git'
-  repo: 'git@github.com-sshdennis:sshdennis/sshdennis.github.io.git'
-  branch: 'master'
-  message: 'Site updated'
+  type: ''
 
 # Search
 search:
