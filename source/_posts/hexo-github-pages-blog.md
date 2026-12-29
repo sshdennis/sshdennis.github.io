@@ -15,6 +15,8 @@ tags:
 
 [GitHub](https://github.com/) 只要是工程師就一定不陌生，它是目前全球最多人使用的程式碼託管平台，主要用來存放和管理軟體專案。它把 Git 的版本控制和協作工具整合在一起，讓開發者可以管理程式碼、追蹤變更，並和其他人一起完成專案。
 
+<!-- more -->
+
 # 為什麼選擇 GitHub 搭配 Hexo 來建立個人網站？
 
 GitHub 搭配 Hexo 是很常見的架站組合，特別適合技術 Blog 或簡單的個人網站。主要有以下幾個原因：
@@ -51,8 +53,6 @@ GitHub 搭配 Hexo 是很常見的架站組合，特別適合技術 Blog 或簡�
     * GitHub Pages 支援自訂網域，可以用自己的網址（例如 yourname.com），不過網域要另外購買。
     * 用 Hexo 可以建立作品集、技術部落格或個人網站，用來展示技能與成果，對求職和建立專業形象都有幫助。
 
-<!-- more -->
-
 # 安裝前的準備工具
 
 在開始安裝 Hexo 之前，需要先準備以下工具：
@@ -73,6 +73,8 @@ $ npm install hexo-cli -g
 $ hexo -v
 ```
 
+不想全域安裝的話，也可以改用 `npx`：把這篇文章裡指令開頭的 `hexo` 換成 `npx hexo` 就行，例如 `npx hexo init`、`npx hexo server`。
+
 # 建立 GitHub 專案
 
 要把網站部署到 GitHub Pages，需要先建立一個 GitHub Repository：
@@ -83,40 +85,47 @@ $ hexo -v
 
 # 建立 Hexo 專案
 
-GitHub Repository 建好之後，照以下步驟建立並初始化 Hexo 專案：
+GitHub Repository 建好之後，照以下步驟建立 Hexo 專案並部署：
 
-1. 使用 Git 將 repository clone 到本機：
-    ```bash
-    $ git clone git@github.com:sshdennis/sshdennis.github.io.git
-    ```
-    * `sshdennis` 記得換成你自己的帳號。
-
-2. 初始化 Hexo 專案：
+1. 初始化 Hexo 專案：
     ```bash
     $ hexo init sshdennis.github.io
     $ cd sshdennis.github.io
     ```
+    * `hexo init` 只能用在空的資料夾，所以這裡是直接建立一個新的資料夾，不用先把 repository clone 下來。
 
-3. 安裝所需的套件：
+2. 安裝所需的套件：
     ```bash
     $ npm install
     ```
 
-4. 啟動 Hexo server 並預覽網站：
+3. 啟動 Hexo server 並預覽網站：
     ```bash
     $ hexo server
     ```
     * 在瀏覽器輸入 http://localhost:4000，即可看到你的 Hexo 網站。
 
-5. 安裝 Hexo 部署外掛，方便將網站內容推送到 GitHub Pages：
+4. 安裝 Hexo 部署外掛，方便將網站內容推送到 GitHub Pages：
     ```bash
     $ npm install hexo-deployer-git --save
     ```
+
+5. 在 `_config.yml` 設定要部署到哪個 repository：
+    ```yaml
+    deploy:
+      type: git
+      repo: git@github.com:sshdennis/sshdennis.github.io.git
+      branch: master
+    ```
+    * `sshdennis` 記得換成你自己的帳號。
+    * `branch` 填 GitHub Pages 用來發布網站的那個 branch，我用的是 `master`。
 
 6. 清理 cache 並 deploy 網站到 GitHub Pages：
     ```bash
     $ hexo clean && hexo deploy
     ```
+
+要注意的是，`hexo deploy` 推上去的只有產出的網頁，文章的原始檔不會一起備份到 GitHub。我後來把部署改成 GitHub Actions，原因和做法寫在[從本機 hexo deploy 改成 GitHub Actions 自動部署](/hexo-deploy-with-github-actions/)。
 
 # Hexo 資料夾與檔案
 

@@ -267,3 +267,11 @@ push 之後大約一分鐘，新文章就會出現在網站上。
 * 每次建置都從乾淨的環境開始，不會有「只有我的電腦建得起來」的狀況。
 
 如果你的 Hexo 部落格也是用 `hexo deploy`，可以先去看一下遠端的 repo 裡有沒有 Markdown 原始檔。沒有的話，至少先把原始檔推到另一個 branch 備份起來。
+
+# 同系列文章
+
+這次重啟部落格的過程，我寫成三篇：
+
+1. [Hexo] 從本機 hexo deploy 改成 GitHub Actions 自動部署（本篇）
+2. [[Git] 同一台電腦使用多個 GitHub 帳號：SSH 設定與 IdentitiesOnly](/github-multiple-accounts-ssh/)
+3. [[Hexo] 維運筆記：如何升級 Hexo 與相關套件](/hexo-upgrade-packages/)

@@ -21,6 +21,8 @@ tags:
 2. 集中管理未完成的內容：草稿放在同一個目錄，一眼就知道哪些文章還在寫。
 3. 可以在本機預覽：Hexo 提供 `--draft` 參數，寫草稿的時候可以在本機預覽。
 
+<!-- more -->
+
 # 建立草稿
 
 要建立一篇新的草稿，可以使用以下指令：
@@ -43,8 +45,6 @@ tags:
 ```
 
 接著就可以開始編輯這篇草稿。
-
-<!-- more -->
 
 # 本機預覽草稿
 
@@ -71,7 +71,7 @@ $ hexo publish "my-first-draft"
   1. 把草稿檔案從 `source/_drafts` 搬到 `source/_posts`。
   2. 檔名與內文維持不變，並在 Front Matter 補上發佈日期。
 
-接著就可以像一般文章一樣，用 `hexo generate` 和 `hexo deploy` 把它部署到 GitHub Pages。
+接著就可以像一般文章一樣，用 `hexo generate` 和 `hexo deploy` 把它部署到 GitHub Pages。如果你的部落格是用 GitHub Actions 部署（做法見[從本機 hexo deploy 改成 GitHub Actions 自動部署](/hexo-deploy-with-github-actions/)），把檔案 push 上去就會自動發布。
 
 # 反悔草稿
 

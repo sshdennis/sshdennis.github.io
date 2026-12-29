@@ -212,3 +212,11 @@ $ git push
 升級本身不難，麻煩的是放太久沒升，一次跨很多版本，要檢查的東西就變多。這次因為文章不多、主題也沒有客製化太多，整個過程還算順利。
 
 之後我打算固定每隔幾個月跑一次 `npm outdated`，每次只跨一點點，出問題也比較容易找到原因。
+
+# 同系列文章
+
+這次重啟部落格的過程，我寫成三篇：
+
+1. [[Hexo] 從本機 hexo deploy 改成 GitHub Actions 自動部署](/hexo-deploy-with-github-actions/)
+2. [[Git] 同一台電腦使用多個 GitHub 帳號：SSH 設定與 IdentitiesOnly](/github-multiple-accounts-ssh/)
+3. [Hexo] 維運筆記：如何升級 Hexo 與相關套件（本篇）

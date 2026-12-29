@@ -272,3 +272,11 @@ identityfile ~/.ssh/id_ed25519_personal
 3. **作者資訊**：每個 repo 各自設定 `user.name` 和 `user.email`，或是用 `includeIf` 自動套用。
 
 其中第一點最容易出問題，因為少了 `IdentitiesOnly yes` 時，讀取公開的 repo 完全正常，看不出異狀。設定完之後建議用 `ssh -T` 把每個別名都測一次，確認回應的帳號是對的。
+
+# 同系列文章
+
+這次重啟部落格的過程，我寫成三篇：
+
+1. [[Hexo] 從本機 hexo deploy 改成 GitHub Actions 自動部署](/hexo-deploy-with-github-actions/)
+2. [Git] 同一台電腦使用多個 GitHub 帳號：SSH 設定與 IdentitiesOnly（本篇）
+3. [[Hexo] 維運筆記：如何升級 Hexo 與相關套件](/hexo-upgrade-packages/)
