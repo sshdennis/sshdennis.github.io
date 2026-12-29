@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 418" width="720" height="418" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei','Heiti TC',sans-serif" role="img" aria-label="對話放不下時的三種處理方式：停下來請你開新對話、把較早的訊息壓縮成摘要、丟掉最舊的訊息">
+<title>對話放不下時的三種處理方式：停下來請你開新對話、把較早的訊息壓縮成摘要、丟掉最舊的訊息</title>
+<rect x="0.5" y="0.5" width="719" height="417" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="360.0" y="36" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold" >對話放不下的時候，常見的三種處理方式</text>
+<line x1="28" y1="167" x2="692" y2="167" stroke="#e5e7eb"/>
+<line x1="28" y1="282" x2="692" y2="282" stroke="#e5e7eb"/>
+<text x="30" y="92" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold" >1. 停下來</text>
+<text x="30" y="116" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="normal" >請你開新對話</text>
+<text x="30" y="136" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="normal" >例：ChatGPT</text>
+<rect x="268" y="70" width="420" height="36" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="272.0" y="74" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="306.7" y="74" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="341.3" y="74" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="376.0" y="74" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="410.7" y="74" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="445.3" y="74" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="480.0" y="74" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="514.7" y="74" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="549.3" y="74" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="584.0" y="74" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="618.7" y="74" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="653.3" y="74" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<text x="268" y="128" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="normal" >桌面全滿，這個對話不能再傳訊息</text>
+<text x="30" y="207" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold" >2. 壓縮成摘要</text>
+<text x="30" y="231" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="normal" >較早的訊息濃縮成一段</text>
+<text x="30" y="251" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="normal" >例：Claude</text>
+<rect x="268" y="185" width="420" height="36" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+<rect x="272" y="189" width="65.3" height="28" rx="3" fill="#fde68a" stroke="#f59e0b" />
+<text x="304.6666666666667" y="208" font-size="13" fill="#92400e" text-anchor="middle" font-weight="bold" >摘要</text>
+<rect x="341.3" y="189" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="376.0" y="189" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="410.7" y="189" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="445.3" y="189" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<text x="584.0" y="208" font-size="13" fill="#9ca3af" text-anchor="middle" font-weight="normal" >空出來的空間</text>
+<text x="268" y="243" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="normal" >對話可以繼續，但摘要比原文短，細節可能漏掉</text>
+<text x="30" y="322" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold" >3. 丟掉最舊的</text>
+<text x="30" y="346" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="normal" >最早的訊息移出桌面</text>
+<text x="30" y="366" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="normal" >例：部分聊天工具</text>
+<rect x="268" y="300" width="420" height="36" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+<rect x="272.0" y="304" width="30.7" height="28" rx="3" fill="#ffffff" stroke="#9ca3af" stroke-dasharray="3 3"/>
+<path d="M282.3,313.0 l10,10 m0,-10 l-10,10" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="306.7" y="304" width="30.7" height="28" rx="3" fill="#ffffff" stroke="#9ca3af" stroke-dasharray="3 3"/>
+<path d="M317.0,313.0 l10,10 m0,-10 l-10,10" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="341.3" y="304" width="30.7" height="28" rx="3" fill="#ffffff" stroke="#9ca3af" stroke-dasharray="3 3"/>
+<path d="M351.7,313.0 l10,10 m0,-10 l-10,10" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="376.0" y="304" width="30.7" height="28" rx="3" fill="#ffffff" stroke="#9ca3af" stroke-dasharray="3 3"/>
+<path d="M386.3,313.0 l10,10 m0,-10 l-10,10" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="410.7" y="304" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="445.3" y="304" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="480.0" y="304" width="30.7" height="28" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="514.7" y="304" width="30.7" height="28" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<text x="618.6666666666667" y="323" font-size="13" fill="#9ca3af" text-anchor="middle" font-weight="normal" >空出來的空間</text>
+<text x="268" y="358" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="normal" >對話可以繼續，但被移出的內容 AI 就看不到了</text>
+</svg>

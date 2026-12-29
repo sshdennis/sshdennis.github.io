@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei','Heiti TC',sans-serif" role="img" aria-label="示意圖：放在對話開頭和最近的內容 AI 記得比較牢，中間的內容最容易漏">
+<title>示意圖：放在對話開頭和最近的內容 AI 記得比較牢，中間的內容最容易漏</title>
+<rect x="0.5" y="0.5" width="719" height="359" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="360.0" y="36" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold" >對話很長的時候，AI 最容易漏掉哪一段？</text>
+<path d="M130,92 C 250,266 510,266 630,92 L630,286 L130,286 Z" fill="#eff6ff"/>
+<line x1="110" y1="286" x2="650" y2="286" stroke="#9ca3af" stroke-width="1.4"/>
+<line x1="110" y1="70" x2="110" y2="286" stroke="#9ca3af" stroke-width="1.4"/>
+<path d="M130,92 C 250,266 510,266 630,92" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<text x="98" y="84" font-size="13" fill="#6b7280" text-anchor="end" font-weight="normal" >記得牢</text>
+<text x="98" y="282" font-size="13" fill="#6b7280" text-anchor="end" font-weight="normal" >容易漏</text>
+<text x="130" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal" >對話的開頭</text>
+<text x="380.0" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal" >中間</text>
+<text x="630" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal" >最近的內容</text>
+<circle cx="130" cy="92" r="5" fill="#2563eb"/>
+<circle cx="630" cy="92" r="5" fill="#2563eb"/>
+<circle cx="380" cy="223" r="6" fill="#dc2626"/>
+<text x="144" y="82" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="normal" >一開始交代的事，記得比較牢</text>
+<text x="616" y="82" font-size="13.5" fill="#1f2937" text-anchor="end" font-weight="normal" >剛剛才講的，也記得比較牢</text>
+<text x="380" y="199" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold" >中間這一段最容易漏</text>
+<text x="696" y="346" font-size="12" fill="#9ca3af" text-anchor="end" font-weight="normal" >示意圖，依 Liu 等人 2023 年的研究結果繪製</text>
+</svg>

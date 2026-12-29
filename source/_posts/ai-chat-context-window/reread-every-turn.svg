@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" width="720" height="452" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei','Heiti TC',sans-serif" role="img" aria-label="每問一次，AI 都把整段對話從頭讀一遍：第 1 次讀 1 則，第 2 次讀 3 則，第 10 次讀 19 則">
+<title>每問一次，AI 都把整段對話從頭讀一遍：第 1 次讀 1 則，第 2 次讀 3 則，第 10 次讀 19 則</title>
+<rect x="0.5" y="0.5" width="719" height="451" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="360.0" y="36" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold" >每問一次，AI 都把整段對話從頭讀一遍</text>
+<text x="140" y="72" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold" >第 1 次提問</text>
+<rect x="91.0" y="92" width="124" height="11" rx="3" fill="#2563eb" stroke="#1d4ed8" />
+<text x="140" y="400" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal" >AI 這次要讀 1 則</text>
+<text x="360" y="72" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold" >第 2 次提問</text>
+<rect x="311.0" y="92" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="285.0" y="107" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="311.0" y="122" width="124" height="11" rx="3" fill="#2563eb" stroke="#1d4ed8" />
+<text x="360" y="400" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal" >AI 這次要讀 3 則</text>
+<text x="580" y="72" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold" >第 10 次提問</text>
+<rect x="531.0" y="92" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="107" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="122" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="137" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="152" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="167" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="182" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="197" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="212" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="227" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="242" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="257" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="272" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="287" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="302" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="317" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="332" width="124" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<rect x="505.0" y="347" width="124" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="531.0" y="362" width="124" height="11" rx="3" fill="#2563eb" stroke="#1d4ed8" />
+<text x="580" y="400" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal" >AI 這次要讀 19 則</text>
+<path d="M236,226 h22 m-7,-6 l7,6 l-7,6" fill="none" stroke="#6b7280" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M456,226 h22 m-7,-6 l7,6 l-7,6" fill="none" stroke="#6b7280" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="176" y="422" width="16" height="11" rx="3" fill="#dbeafe" stroke="#93c5fd" />
+<text x="199" y="432" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal" >你之前的訊息</text>
+<rect x="306" y="422" width="16" height="11" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+<text x="329" y="432" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal" >AI 之前的回覆</text>
+<rect x="438" y="422" width="16" height="11" rx="3" fill="#2563eb" stroke="#1d4ed8" />
+<text x="461" y="432" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal" >這次的新問題</text>
+</svg>
