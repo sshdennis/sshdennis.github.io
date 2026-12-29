@@ -103,7 +103,7 @@ GitHub Repository 建好之後，照以下步驟建立 Hexo 專案並部署：
     ```bash
     $ hexo server
     ```
-    * 在瀏覽器輸入 http://localhost:4000，即可看到你的 Hexo 網站。
+    * 在瀏覽器輸入 <http://localhost:4000>，即可看到你的 Hexo 網站。
 
 4. 安裝 Hexo 部署外掛，方便將網站內容推送到 GitHub Pages：
     ```bash
